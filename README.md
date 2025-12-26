@@ -1,2 +1,21 @@
-# Library-Management-System-Java-
-A Java console-based application that manages library books using object-oriented programming principles. The project demonstrates core Java concepts such as encapsulation, class interaction, and basic system logic, developed for academic practice.
+# 📚 Library Management System (Java)
+
+A simple **Java console-based Library Management System** that allows basic management of books using object-oriented programming concepts.
+
+This project was developed to demonstrate Java fundamentals and OOP principles.
+
+
+
+## ✨ Features
+- 📖 Add books to the library
+- 📋 View available books
+- 🔍 Search for books
+- 🧩 Object-Oriented design
+- 🖥️ Console-based interface
+
+
+
+## 🛠️ Technologies Used
+- **Java**
+- Object-Oriented Programming (OOP)
+- Console I/O
